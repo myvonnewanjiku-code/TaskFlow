@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "TaskFlow Application",
+            "request": "launch",
+            "mainClass": "com.taskflow.TaskFlowApplication",
+            "projectName": "taskflow",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
